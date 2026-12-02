@@ -16,7 +16,7 @@ I'm a systems and cybersecurity administrator at Hickory Computer, an MSP in Hic
 
 ## Offensive security training
 
-I study about two hours a day after work. As of November 2026 I'm 92.9% through the CPTS path and currently working through Windows Privilege Escalation (61%). I plan to sit the exam in December 2026 or January 2027.
+I study about two hours a day after work. As of November 2026 I have completed the CPTS path. I plan to sit the exam in December 2026 or January 2027.
 
 My Obsidian notes from the path are up to 249 pages covering 130+ tools: service enumeration by port, AD and Kerberos attacks, credential hunting, and pivoting.
 
